@@ -21,7 +21,7 @@ Here are the following Components for the Upperside:
 - 
 And the Wireing-Diagram for the Upperside:
 
-![Projektübersicht](Trailer 7.jpg)
+![Projektübersicht](Trailer7.jpg)
 
 Here are the following Components for the Underside:
 
