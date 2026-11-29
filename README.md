@@ -18,7 +18,7 @@ Here are the following Components for the Upperside:
 - 1x PCF8591 AD/DA Konverter Modul
 - 1x BME280   Temperatur, Luftdruck, Luftfeuchtigkeit
 - 1x GY-521 3-Achsen Gyroskop Sensor Beschleunigungssensor
-- 
+
 And the Wireing-Diagram for the Upperside:
 
 ![Projektübersicht](Trailer7.jpg)
