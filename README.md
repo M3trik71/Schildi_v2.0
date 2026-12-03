@@ -169,7 +169,18 @@ It should be able to make Sounds or play Tones.
 
 ----------------------------------------------------------
 
-Possible new Modules?
+Possible new Modules/Ideas?
+
+Autark Solar powered Space:
+
+10x12cm, 	- Solarzelle 12V 5w
+8x12cm, 	- Solarzelle  6v 1w
+5x7cm, 		- Solarzelle
+8x8cm, 		- Solarzelle  6v 1w
+8x8cm, 		- Solarzelle  6v 1w
+6x6cm, 		- Solarzelle
+6x6cm. 		- Solarzelle
+
 
 For wireless charging:
 - 5V 2A Kabelloses Ladegerät PCBA Leiterplatten Empfängermodul für Handy Schnellladung mit kabellosem Ladegerät PCBA Spulen Sendermodul
