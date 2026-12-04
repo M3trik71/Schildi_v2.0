@@ -47,6 +47,30 @@ Here are the following Components for the Frontside:
 - 2x AZDelivery 0,96 Zoll OLED Display I2C - SSD1306 Modul
 - 1x OLED Display SH1106 Modul
 - 1x Servo Port
+
+
+----------------------------------------------------------
+
+Power consumption chart for the individual components:
+
+- 1x Raspberry 5 8GB 											+ 2.000 mAh
+  
+- 1x Raspberry Pi Expansion Board Model B 						+ 20 mAh
+- 1x USB Soundmodul Waveshare 									+ 60 mAh
+- 2x 8Ω 5W Speaker												+ 1.300 mAh
+- 1x INA226 Voltage-to-Current Module							+ 1 mAh
+- 1x USB HBVCAM-V2101 HD Wide Angle Camera						+ 150 mAh
+- 1x Yahboom AI Voice Interaction Module						+ 300 mAh
+- 1x PCF8591 AD/DA Konverter Modul  							+ 5 mAh
+- 1x BME280 Temperature, air pressure, humidity Modul			+ 1 mAh
+- 1x GY-521 3-axis gyroscope sensor, accelerometer Modul		+ 6 mAh
+- 2x OLED-Display 1,3 Zoll, 128 x 64 Pixel, SPI - SH1106 Modul	+ 50 mAh
+- 1x OLED Display Blue 0.91 Zoll 128*32 SSD1306 I2C Modul		+ 15 mAh
+ 
+																= 3.908 mAh
+
+- 13x LX-224HV High Power Servos								+ 28.600 mAh (2.200 mAh [full Movement] x 13 Servos)
+  																= 32.508mAh
   
 
 ----------------------------------------------------------
@@ -107,7 +131,7 @@ Ports:
 - 1x DC Charging Port
 
 ----------------------------------------------------------
-12x LX-224HV High Power Servos
+13x LX-224HV High Power Servos
 
 ![Projektübersicht](LX-224HV-Servos.png)
 
