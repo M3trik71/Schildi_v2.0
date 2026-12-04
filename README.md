@@ -65,8 +65,7 @@ Power consumption chart for the individual components:
 - 1x BME280 Temperature, air pressure, humidity Modul			+ 1 mAh
 - 1x GY-521 3-axis gyroscope sensor, accelerometer Modul		+ 6 mAh
 - 2x OLED-Display 1,3 Zoll, 128 x 64 Pixel, SPI - SH1106 Modul	+ 50 mAh
-- 1x OLED Display Blue 0.91 Zoll 128*32 SSD1306 I2C Modul		+ 15 mAh
- 
+- 1x OLED Display Blue 0.91 Zoll 128*32 SSD1306 I2C Modul		+ 15 mAh 
 																= 3.908 mAh
 
 - 13x LX-224HV High Power Servos								+ 28.600 mAh (2.200 mAh [full Movement] x 13 Servos)
