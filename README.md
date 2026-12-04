@@ -28,7 +28,7 @@ Here are the following Components for the Underside:
 
 ![Projektübersicht](Trailer5.jpg)
 
-- 1x Red Power 10000mAh 3S1P 11.1V Battery
+- 1x Red Power 10000mAh 3S1P 11.1V 35c/70c Battery 
 - 1x Main Switch
 - 1x F5AL230V Fuse
 - 1x INA226 Spannungs Strom Modul
@@ -71,6 +71,9 @@ Power consumption chart for the individual components:
 
 - 13x LX-224HV High Power Servos								+ 28.600 mAh (2.200 mAh [full Movement] x 13 Servos)
   																= 32.508mAh
+
+
+approx. 2 hours 10 minutes (130 minutes) with moderate movement.
   
 
 ----------------------------------------------------------
