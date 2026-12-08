@@ -64,11 +64,11 @@ Here are the following Components for the Frontside:
 
 Here is a look at the Ultrasonic-Sonar-Modul, who is under the front turtle shell:
 
-![Projektübersicht](image9.jpg)
+![Projektübersicht](image8.jpg)
 
 Visualization of the Sonar:
 
-![Projektübersicht](image8.jpg)
+![Projektübersicht](image9.jpg)
 
 
 ----------------------------------------------------------
