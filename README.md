@@ -5,6 +5,13 @@ This Python project is a newer android-robotic-pet from one of my earlier Projec
 
 ![Projektübersicht](image2.jpg)
 
+----------------------------------------------------------
+
+Here are the following Components for the Topside:
+
+
+----------------------------------------------------------
+
 Here are the following Components for the Underside:
 
 - 1x Raspberry Pi 5 4GB
@@ -24,6 +31,8 @@ And the Wireing-Diagram for the Upperside:
 
 ![Projektübersicht](image7.jpg)
 
+----------------------------------------------------------
+
 Here are the following Components for the Underside:
 
 ![Projektübersicht](image5.jpg)
@@ -38,6 +47,8 @@ Here are the following Components for the Underside:
 And the Wireing-Diagram for the Underside:
 
 ![Projektübersicht](image6.jpg)
+
+----------------------------------------------------------
 
 Here are the following Components for the Frontside:
 
@@ -74,6 +85,12 @@ Power consumption chart for the individual components:
 
 approx. 2 hours 10 minutes (130 minutes) with moderate movement.
   
+
+----------------------------------------------------------
+
+![Projektübersicht](image9.jpg)
+
+![Projektübersicht](image8.jpg)
 
 ----------------------------------------------------------
 
