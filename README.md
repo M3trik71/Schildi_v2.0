@@ -18,6 +18,7 @@ Here are the following Components for the Underside:
 - 1x BME280   Temperatur, Luftdruck, Luftfeuchtigkeit
 - 1x GY-521 3-Achsen Gyroskop Sensor Beschleunigungssensor
 
+![Projektübersicht](image3.jpg)
 
 And the Wireing-Diagram for the Upperside:
 
