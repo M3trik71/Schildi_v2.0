@@ -62,6 +62,17 @@ Here are the following Components for the Frontside:
 
 ----------------------------------------------------------
 
+Here is a look at the Ultrasonic-Sonar-Modul, who is under the front turtle shell:
+
+![Projektübersicht](image9.jpg)
+
+Visualization of the Sonar:
+
+![Projektübersicht](image8.jpg)
+
+
+----------------------------------------------------------
+
 Power consumption chart for the individual components:
 
 - 1x Raspberry 5 8GB 											+ 2.000 mAh
@@ -85,12 +96,6 @@ Power consumption chart for the individual components:
 
 approx. 2 hours 10 minutes (130 minutes) with moderate movement.
   
-
-----------------------------------------------------------
-
-![Projektübersicht](image9.jpg)
-
-![Projektübersicht](image8.jpg)
 
 ----------------------------------------------------------
 
