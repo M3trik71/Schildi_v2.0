@@ -3,7 +3,7 @@
 
 This Python project is a newer android-robotic-pet from one of my earlier Projects called "Schildi_v1.0". The Base is a "Hiwonder SpiderPi Standard", equipped with clever sensors, it continuously scans its surroundings, processes data in real-time, and reacts completely autonomously with appropriate actions.
 
-![Projektübersicht](Trailer2.jpg)
+![Projektübersicht](image2.jpg)
 
 Here are the following Components for the Underside:
 
@@ -18,15 +18,15 @@ Here are the following Components for the Underside:
 - 1x BME280   Temperatur, Luftdruck, Luftfeuchtigkeit
 - 1x GY-521 3-Achsen Gyroskop Sensor Beschleunigungssensor
 
-![Projektübersicht](Trailer3.jpg)
+![Projektübersicht](image3.jpg)
 
 And the Wireing-Diagram for the Upperside:
 
-![Projektübersicht](Trailer7.jpg)
+![Projektübersicht](image7.jpg)
 
 Here are the following Components for the Underside:
 
-![Projektübersicht](Trailer5.jpg)
+![Projektübersicht](image5.jpg)
 
 - 1x Red Power 10000mAh 3S1P 11.1V 35c/70c Battery 
 - 1x Main Switch
@@ -37,11 +37,11 @@ Here are the following Components for the Underside:
 
 And the Wireing-Diagram for the Underside:
 
-![Projektübersicht](Trailer6.jpg)
+![Projektübersicht](image6.jpg)
 
 Here are the following Components for the Frontside:
 
-![Projektübersicht](Trailer4.jpg)
+![Projektübersicht](image4.jpg)
 
 - 1x HBVCAM-V2101 HD Wide Angle Camera 
 - 2x AZDelivery 0,96 Zoll OLED Display I2C - SSD1306 Modul
