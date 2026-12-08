@@ -112,6 +112,7 @@ Internal:
 - Cortex-M3 32-bit high-performance Arm chip
 - 3-axis accelerator/ 3-axis gyroscope
 
+
 Ports:
 
 - 1x Fan Port
