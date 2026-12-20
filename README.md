@@ -69,7 +69,7 @@ Here is a look at the Ultrasonic-Sonar-Modul, who is under the front turtle shel
 
 That Ultrasonic-Sonar-Modul can swing in a range of motion with +55° and -55° Degree
 
-![Projektübersicht](image10.jpg)
+![Projektübersicht](image10.jpeg)
 
 It is also still possible to Visualize of the Sonar:
 
