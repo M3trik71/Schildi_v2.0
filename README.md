@@ -11,7 +11,11 @@ This Python project is a newer android-robotic-pet from one of my earlier Projec
 
 Here are the following Components for the Topside:
 
-
+- 3x LDR Photo Sensor
+- 1x HW-SR06 Ultrasonic Distance Sensor
+- 1x 9g Servo
+- 1x 1W left/right Speaker
+  
 ----------------------------------------------------------
 
 # Upperside
@@ -112,6 +116,8 @@ approx. 2 hours 10 minutes (130 minutes) with moderate movement.
   
 
 ----------------------------------------------------------
+
+# Project Informations
 
 The following are individual descriptions of the various components::
 
