@@ -7,12 +7,16 @@ This Python project is a newer android-robotic-pet from one of my earlier Projec
 
 ----------------------------------------------------------
 
+# Topside
+
 Here are the following Components for the Topside:
 
 
 ----------------------------------------------------------
 
-Here are the following Components for the Underside:
+# Upperside
+
+Here are the following Components for the Upperside:
 
 - 1x Raspberry Pi 5 4GB
 - 1x Raspberry Pi 5 Expansion Board Model B
@@ -33,6 +37,8 @@ And the Wireing-Diagram for the Upperside:
 
 ----------------------------------------------------------
 
+# Underside
+
 Here are the following Components for the Underside:
 
 ![Projektübersicht](image5.jpg)
@@ -49,6 +55,8 @@ And the Wireing-Diagram for the Underside:
 ![Projektübersicht](image6.jpg)
 
 ----------------------------------------------------------
+
+# Frontside
 
 Here are the following Components for the Frontside:
 
@@ -77,8 +85,9 @@ It is also still possible to Visualize of the Sonar:
 
 
 ----------------------------------------------------------
+# Power Consumption
 
-Power consumption chart for the individual components:
+A Power consumption chart for the individual components:
 
 - 1x Raspberry 5 8GB 											+ 2.000 mAh
   
