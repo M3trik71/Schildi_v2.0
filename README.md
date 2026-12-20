@@ -62,11 +62,16 @@ Here are the following Components for the Frontside:
 
 ----------------------------------------------------------
 
+# Ultrasonic-Sonar-Modul
 Here is a look at the Ultrasonic-Sonar-Modul, who is under the front turtle shell:
 
 ![Projektübersicht](image8.jpg)
 
-Visualization of the Sonar:
+That Ultrasonic-Sonar-Modul can swing in a range of motion with +55° and -55° Degree
+
+![Projektübersicht](image10.jpg)
+
+It is also still possible to Visualize of the Sonar:
 
 ![Projektübersicht](image9.jpg)
 
