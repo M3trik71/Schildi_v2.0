@@ -1,0 +1,12 @@
+{
+  "step_count": 10,
+  "epsilon": 0.23777753261644297,
+  "q_table": {
+    "dark|quiet|batt_unk|env_same": {
+      "idle": 0.4499,
+      "look_around": 0.0,
+      "blink_twice": 0.0,
+      "chirp": 0.0
+    }
+  }
+}
