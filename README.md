@@ -56,7 +56,7 @@ Here are the following Components for the Underside:
 
 And the Wireing-Diagram for the Underside:
 
-![Projektübersicht](image6.jpg)
+![Projektübersicht](image11.jpg)
 
 ----------------------------------------------------------
 
