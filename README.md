@@ -196,7 +196,7 @@ HBVCAM-V2101 HD Wide Angle Camera
 
 ----------------------------------------------------------
 
-What should the robot can do?
+# What should the robot can do?
 
 It should be able to walk in any Directions.
 - Walks with 6-port Bus Servo LX-224HV-Servos 
@@ -227,7 +227,7 @@ It should be able to open his mouth, and also grasp and lift things with his mou
   
 ----------------------------------------------------------
 
-Possible new Modules/Ideas?
+# Possible new Modules/Ideas?
 
 For wireless charging:
 - 24V 3A Kabelloses Ladegerät, PCBA Leiterplatten für Ladegerät
