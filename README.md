@@ -9,20 +9,18 @@ Short-term memory / Environmental map (local & deterministic): The android robot
 
 Long-term habits / Weighted learning (lightweight AI layer): A compact model—such as a contextual bandit, a Q-table with a limited state space, or a simple JSON-based memory—learns which actions yield positive outcomes in specific states. For example: "If there is strong light from the left (240°/270°) and the battery is full, look around or turn toward the light"; "If shaken, crouch down or remain alert"; "If the battery is low, stay still."
 
-Safety guardrails (prioritized over AI logic): Battery warnings, servo movement limits, cooldown periods, and "halt" commands always take precedence.
-
 This "consciousness" is implemented within the `behavior.py` module and addresses three key areas:
 
-State condensation: Defining states (e.g., light sector, motion/rest status, battery health, "mood")—kept sufficiently simple to ensure the robot can effectively learn without being overwhelmed by irrelevant noise.
+1. State condensation: Defining states (e.g., light sector, motion/rest status, battery health, "mood")—kept sufficiently simple to ensure the robot can effectively learn without being overwhelmed by irrelevant noise.
 
-Deriving rewards from sensor data:
+2. Deriving rewards from sensor data:
 - Curiosity reward: Triggered when a new light angle or a change in the environment is detected.
 - Comfort reward: Granted when the robot is in a stable position (no falls or violent shaking) and the battery level is within a safe range.
-  
-Cost/Penalty: excessive movement when the battery is low, or getting stuck in a repetitive loop.
+- Cost/Penalty: excessive movement when the battery is low, or getting stuck in a repetitive loop.
 
-Persistence (memory.json): After a few days, you will notice differences in the intelligence of the android robot.
+3. Persistence (memory.json): After a few days, you will notice differences in the intelligence of the android robot.
 
+Safety guardrails (prioritized over AI logic): Battery warnings, servo movement limits, cooldown periods, and "halt" commands always take precedence.
 
 ![Projektübersicht](image2.jpg)
 
