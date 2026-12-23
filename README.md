@@ -1,13 +1,17 @@
 # Schildi_v2.0
 ![Projektübersicht](finish.jpg)
 
-This Python project is a newer android-robotic-pet from one of my earlier Projects called "Schildi_v1.0". The Base is a "Hiwonder SpiderPi Standard", equipped with clever sensors, it continuously scans its surroundings, processes data in real-time, and reacts completely autonomously with appropriate actions.
+This Python project is a newer android-robotic-pet from one of my earlier Projects called "Schildi_v1.0". 
 
 The android robot utilizes a hybrid learning and reasoning system, consisting of a classic AI LLM (Large Language Model) combined with an advanced AGI (Artificial General Intelligence) component.
+
+The Base is a "Hiwonder SpiderPi Standard", equipped with clever sensors, it continuously scans its surroundings, processes data in real-time, and reacts completely autonomously with appropriate actions.
 
 Short-term memory / Environmental map (local & deterministic): The android robot tracks ambient light (last_sun_direction_deg), temperature and atmospheric pressure (via BMP280), physical disturbances such as shaking or tilting (via MPU6050), and battery status (via INA226).
 
 Long-term habits / Weighted learning (lightweight AI layer): A compact model—such as a contextual bandit, a Q-table with a limited state space, or a simple JSON-based memory—learns which actions yield positive outcomes in specific states. For example: "If there is strong light from the left (240°/270°) and the battery is full, look around or turn toward the light"; "If shaken, crouch down or remain alert"; "If the battery is low, stay still."
+
+![Projektübersicht](image2.jpg)
 
 This "consciousness" is implemented within the `behavior.py` module and addresses three key areas:
 
@@ -22,7 +26,7 @@ This "consciousness" is implemented within the `behavior.py` module and addresse
 
 Safety guardrails (prioritized over AI logic): Battery warnings, servo movement limits, cooldown periods, and "halt" commands always take precedence.
 
-![Projektübersicht](image2.jpg)
+
 
 ----------------------------------------------------------
 
