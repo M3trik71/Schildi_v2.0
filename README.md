@@ -177,7 +177,7 @@ Ports:
 
 - PCF8591 AD/DA Konverter Modul  
 - 3x LDR Photo Sensor
-
+- 3x 10K Resistor
 ----------------------------------------------------------
 16x LX-224HV High Power Servos
 
