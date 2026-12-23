@@ -105,11 +105,11 @@ A Power consumption chart for the individual components:
 - 1x HW-SR06 Ultrasonic-Sonar-Modul								+ 15 mAh
 																= 3.608 mAh
 
-- 13x LX-224HV High Power Servos								+ 28.600 mAh (2.200 mAh [full Movement] x 13 Servos)
-  																= 32.208mAh
+- 16x LX-224HV High Power Servos								+ 35.200 mAh (2.200 mAh [full Movement] x 16 Servos)
+  																= 38.808mAh
 
 approx. 2 hours 10 minutes (130 minutes) with full Movements,
-or up to 6h with moderate Movements.
+or up to 6h with moderate/no Movements.
   
 
 ----------------------------------------------------------
@@ -170,9 +170,16 @@ Ports:
 - 2x Function Key 
 - 1x Power Port
 - 1x DC Charging Port
+  
+----------------------------------------------------------
+
+![Projektübersicht](PCF8591.png)
+
+- PCF8591 AD/DA Konverter Modul  
+- 3x LDR Photo Sensor
 
 ----------------------------------------------------------
-13x LX-224HV High Power Servos
+16x LX-224HV High Power Servos
 
 ![Projektübersicht](LX-224HV-Servos.png)
 
