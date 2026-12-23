@@ -115,7 +115,6 @@ It is also still possible to Visualize of the Sonar:
 
 # Solar-Track-Modul
 ![Projektübersicht](pcf8591sensor.jpg)
-
 Mounted on the turtle shell are three LDR light sensors, arranged in a triangle. 
 These sensors are connected to a PCF8591 AD/DA converter module to measure light intensity. Based on these three values, 
 the precise direction and intensity of the sunlight are determined.
