@@ -173,7 +173,7 @@ Ports:
   
 ----------------------------------------------------------
 
-![Projektübersicht](PCF8591.png)
+![Projektübersicht](pcf8591.jpg)
 
 - PCF8591 AD/DA Konverter Modul  
 - 3x LDR Photo Sensor
