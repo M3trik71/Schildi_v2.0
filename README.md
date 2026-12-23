@@ -114,7 +114,7 @@ It is also still possible to Visualize of the Sonar:
 ----------------------------------------------------------
 
 # Solar-track-Modul
-![Projektübersicht](pcf8591.jpg)
+![Projektübersicht](pcf8591sensor.jpg)
 
 
 ----------------------------------------------------------
