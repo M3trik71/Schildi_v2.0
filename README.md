@@ -34,10 +34,15 @@ Here are the following Components for the Topside:
 - 1x HW-SR06 Ultrasonic Distance Sensor
 - 1x 9g Servo
 - 1x 1W left/right Speaker
+    
+----------------------------------------------------------
+# Middleside
+
+- 1x 10000mAh 11.1V 3S1P 35C/70C Lipo Battery
   
 ----------------------------------------------------------
 
-# Upperside
+# Bottomside
 
 Here are the following Components for the Upperside:
 
@@ -104,6 +109,12 @@ That Ultrasonic-Sonar-Modul can swing in a range of motion with +55° and -55° 
 It is also still possible to Visualize of the Sonar:
 
 ![Projektübersicht](image9.jpg)
+
+
+----------------------------------------------------------
+
+# Solar-track-Modul
+![Projektübersicht](pcf8591.jpg)
 
 
 ----------------------------------------------------------
