@@ -26,7 +26,7 @@
 
 # 3d - linker SD1306 Display 0.7zoll (connected)
 
-# 40 - INA226 (connected)
+# 40 - INA226 Voltage Sensor (connected)
 
 # 48 - PCF8591 8-Bit-Analog-zu-Digital Wandlermodul (ADC/DAC) (connected)
 
