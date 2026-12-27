@@ -70,7 +70,7 @@ And the Wireing-Diagram for the Upperside:
 
 Here are the following Components for the Underside:
 
-![Projektübersicht](image5.jpg)
+![Projektübersicht](image12.jpeg)
 
 - 1x Red Power 10000mAh 3S1P 11.1V 35c/70c Battery 
 - 1x Main Switch
