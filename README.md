@@ -274,6 +274,9 @@ It should be able to open his mouth, and also grasp and lift things with his mou
 
 # Possible new Modules/Ideas?
 
+For touch Feeling response:
+- Grove Capacitive Touch Slide Sensor(CY8C4014LQI) - I2C Address 0x08
+
 For wireless charging:
 - 24V 3A Kabelloses Ladegerät, PCBA Leiterplatten für Ladegerät
   PCBA Spulen Sendermodul und Empfängermodul
