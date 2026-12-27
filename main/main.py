@@ -16,6 +16,10 @@
 
 # ------------ Adress Assignment -----------
 
+# 8  - Grove Capacitive Touch Slide Sensor (CY8C4014LQI) (disconnected)
+
+
+
 # 3c - rechter SH1106 Display 0.7zoll (connected)
 
 # 3d - linker SD1306 Display 0.7zoll (connected)
