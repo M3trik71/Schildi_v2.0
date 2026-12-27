@@ -275,7 +275,10 @@ It should be able to open his mouth, and also grasp and lift things with his mou
 # Possible new Modules/Ideas?
 
 For touch Feeling response:
-- Grove Capacitive Touch Slide Sensor(CY8C4014LQI) - I2C Address 0x08
+- Grove Capacitive Touch Slide Sensor(CY8C4014LQI) - I2C Address 0x08 / 8
+
+For Movement response between 3 to 5m:
+- Soldered PIR-Bewegungssensor Breakout, AM312, ATTiny404, easyC / Qwiic - I2C Address 0x30-0x37 / 49-55
 
 For wireless charging:
 - 24V 3A Kabelloses Ladegerät, PCBA Leiterplatten für Ladegerät
