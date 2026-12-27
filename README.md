@@ -72,13 +72,16 @@ Here are the following Components for the Underside:
 
 ![Projektübersicht](image12.jpeg)
 
-- 1x Red Power 10000mAh 3S1P 11.1V 35c/70c Battery 
 - 1x Main Switch
-- 1x F5AL230V Fuse
+- 1x F20AL230V Fuse
 - 1x INA226 Spannungs Strom Modul
+- 1x 3S Active Balancer
+- 1x Ideal Diode Modul, 50A Solar Rückstromschutz MOSFET 9-70V
+- 1x XL4015 CC/CV Charging Modul
+- 1x Spannungswarner / MCU
 - 1x Free Positiv Cable
 - 1x Free Negative Cable
-
+  
 And the Wireing-Diagram for the Underside:
 
 ![Projektübersicht](image11.jpg)
