@@ -18,6 +18,8 @@
 
 # 8  - Grove Capacitive Touch Slide Sensor (CY8C4014LQI) (disconnected)
 
+# 49-55 - Soldered PIR-Bewegungssensor Breakout, AM312, ATTiny404, easyC / Qwiic (disconnected)
+
 
 
 # 3c - rechter SH1106 Display 0.7zoll (connected)
