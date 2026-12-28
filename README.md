@@ -104,7 +104,6 @@ Here are the following Components for the Frontside:
 
 - 1x HBVCAM-V2101 HD Wide Angle Camera 
 - 2x AZDelivery 0,96 Zoll OLED Display I2C - SSD1306 Modul
-- 1x OLED Display SH1106 Modul
 - 1x Servo Port
 
 
@@ -160,6 +159,41 @@ A Power consumption chart for the individual components:
 approx. 2 hours 10 minutes (130 minutes) with full Movements,
 or up to 6h with moderate/no Movements.
   
+----------------------------------------------------------
+
+# Weight and Balance
+
+- 1x 10000mAh 11.1V 3S1P 35C/70C Lipo Battery						660g
+- 1x Raspberry 5 8GB 											     50g
+- 1x Raspberry Pi Expansion Board Model B 						     30g
+- 1x USB Soundmodul Waveshare 									     14g
+- 2x 8Ω 5W Speaker												     35g
+- 1x INA226 Voltage-to-Current Module							      7g
+- 1x USB HBVCAM-V2101 HD Wide Angle Camera						     19g
+- 1x PCF8591 AD/DA Konverter Modul  							      3g
+- 1x BME280 Temperature, air pressure, humidity Modul			      2g
+- 1x GY-521 3-axis gyroscope sensor, accelerometer Modul			  3g
+- 2x OLED-Display 1,3 Zoll, 128 x 64 Pixel, SPI - SH1106 Modul	     24g
+- 1x HW-SR06 Ultrasonic-Sonar-Modul								     10g
+- 1x 3S Active Balancer												 70g
+- 1x Ideal Diode Modul, 50A Solar Rückstromschutz MOSFET 9-70V		 39g
+- 1x XL4015 CC/CV Charging Modul									 50g
+- 1x Spannungswarner / MCU											  9g
+- 3x LDR Photo Sensor												  3g
+
+
+
+
+- 1x F20AL230V Fuse
+  
+- 2x 9MG Servos  													18g
+
+
+- 1x Free Positiv Cable
+- 1x Free Negative Cable
+- 1x Main Switch
+
+
 
 ----------------------------------------------------------
 
