@@ -44,9 +44,11 @@ Here are the following Components for the Topside:
 
 Here are the following Components for the Middleside:
 
-- SDA / SCL / GND / VCC Connectors
-- 9g Servo Connector
 - 1x 10000mAh 11.1V 3S1P 35C/70C Lipo Battery
+- 1x 1W Speaker Connectors
+- 3x SDA / SCL / GND / VCC Connectors
+- 9g Servo Connector
+
   
 ----------------------------------------------------------
 
