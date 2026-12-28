@@ -161,7 +161,7 @@ or up to 6h with moderate/no Movements.
   
 ----------------------------------------------------------
 
-# Weight and Balance
+# Weight 
 
 - 1x 10000mAh 11.1V 3S1P 35C/70C Lipo Battery						660g
 - 1x Raspberry 5 8GB 											     50g
@@ -180,19 +180,21 @@ or up to 6h with moderate/no Movements.
 - 1x XL4015 CC/CV Charging Modul									 50g
 - 1x Spannungswarner / MCU											  9g
 - 3x LDR Photo Sensor												  3g
+- 1x JZK-Wippschalter / Mainswitch									 17g
+- 1x F20AL230V Inline-Fuseholder with 20A Fuse						  9g
+- 1x I2C Gravity HUB v1.0											 17g
+- 2x 9MG Servos  													 18g
+- 16x LX-224HV High Power Servos (62g/each)							992g
 
+																= 2.081g
+- Cable, Frame and stuff										    219g
 
+													Total:		= 2.300g
 
+# Lift-Power
 
-- 1x F20AL230V Fuse
-  
-- 2x 9MG Servos  													18g
-
-
-- 1x Free Positiv Cable
-- 1x Free Negative Cable
-- 1x Main Switch
-
+- LX-224HV High Power Servos with a 13,5cm Lever arm	   max:   1,48KG
+- LX-224HV High Power Servos with a 6cm Lever arm		   max:	  3,33KG
 
 
 ----------------------------------------------------------
