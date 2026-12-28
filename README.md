@@ -186,10 +186,10 @@ or up to 6h with moderate/no Movements.
 - 2x 9MG Servos  													 18g
 - 16x LX-224HV High Power Servos (62g/each)							992g
 
-																= 2.081g
+		                                                        = 2.081g
 - Cable, Frame and stuff										    219g
 
-													Total:		= 2.300g
+Total:															= 2.300g
 
 # Lift-Power
 
