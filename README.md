@@ -74,9 +74,9 @@ And the Wireing-Diagram for the Bottomside:
 
 # Underside
 
-Here are the following Components for the Underside:
-
 ![Projektübersicht](image12.jpeg)
+
+Here are the following Components for the Underside:
 
 - 1x Main Switch
 - 1x F20AL230V Fuse
@@ -96,9 +96,9 @@ And the Wireing-Diagram for the Underside:
 
 # Frontside
 
-Here are the following Components for the Frontside:
-
 ![Projektübersicht](image4.jpg)
+
+Here are the following Components for the Frontside:
 
 - 1x HBVCAM-V2101 HD Wide Angle Camera 
 - 2x AZDelivery 0,96 Zoll OLED Display I2C - SSD1306 Modul
